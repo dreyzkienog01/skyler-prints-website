@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shop>
+	<storeInfo>
+		<name>Skyler Prints &amp; Crafts</name>
+		<logo>logo 1.png</logo>
+		<facebook>https://www.facebook.com/aviannaskyler.montefrio</facebook>
+		<contact>
+			<number>09855338641</number>
+			<number>09473359056</number>
+		</contact>
+		<address>
+            Purok Masipag, Brgy. Sta. Cruz, Koronadal City, South Cotabato 9506
+        </address>
+	</storeInfo>
+	<products>
+		<product>
+			<name>Ref Magnet</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>16.00</price>
+		</product>
+		<product>
+			<name>Mini Rosary</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>16.00</price>
+		</product>
+		<product>
+			<name>Dome Souvenir</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>25.00</price>
+		</product>
+		<product>
+			<name>Party Hat</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>20.00</price>
+		</product>
+		<product>
+			<name>Party Bags / Loot Bags</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>22.00</price>
+		</product>
+		<product>
+			<name>Gable Box / Loot Box</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>40.00</price>
+		</product>
+		<product>
+			<name>Chip Bags</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>20.00</price>
+		</product>
+		<product>
+			<name>Acrylic Keychain</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>15.00</price>
+		</product>
+		<product>
+			<name>Styro Name Backdrop / Cutout</name>
+			<minimumOrder>1 pc</minimumOrder>
+			<price>350.00</price>
+		</product>
+		<product>
+			<name>Magnetic Calendar</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>25.00</price>
+		</product>
+		<product>
+			<name>Commercial Calendar</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>25.00</price>
+		</product>
+		<product>
+			<name>Customized Round Fan</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>25.00</price>
+		</product>
+		<product>
+			<name>Customized Mug</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>95.00</price>
+		</product>
+		<product>
+			<name>Customized Trucker Cap</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>110.00</price>
+		</product>
+		<product>
+			<name>Sintra Plaque for Giveaways</name>
+			<minimumOrder>10 pcs</minimumOrder>
+			<price>30.00</price>
+		</product>
+		<product>
+			<name>Sintra Photo Frame</name>
+			<minimumOrder>Varies</minimumOrder>
+			<price>Contact for price</price>
+		</product>
+	</products>
+</shop>
